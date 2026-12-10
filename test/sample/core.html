@@ -1,0 +1,18 @@
+<script>
+window.ORDER.push('b');
+function show(id, v) { document.getElementById(id).textContent = typeof v === 'string' ? v : JSON.stringify(v); }
+/* 일부러 readyState 확인 없이 DOMContentLoaded 만 기다린다 — 대역이 대신 불러 주는지 본다 */
+document.addEventListener('DOMContentLoaded', function () {
+  window.ORDER.push('ready');
+  show('boot', BOOT_DATA);
+  show('page', PAGE_HINT + ' / ' + document.body.getAttribute('data-page'));
+  show('order', window.ORDER.join(','));
+  google.script.run.withSuccessHandler(function (r, u) { show('hello', r.msg + ' · ' + u); }).withUserObject('짐').apiHello('하늘');
+  var r = google.script.run.withFailureHandler(function (e) { show('add', '실패 ' + e.message); });
+  r.withSuccessHandler(function (n) { show('add', '합 ' + n); });
+  r.apiAdd(2, 3);
+  google.script.run.withFailureHandler(function (e) { show('fail', '실패: ' + e.message); }).apiFail();
+  google.script.url.getLocation(function (l) { show('loc', l.parameter); });
+});
+window.addEventListener('load', function () { show('loaded', '불러오기 끝'); });
+</script>

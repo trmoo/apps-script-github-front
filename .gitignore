@@ -1,0 +1,7 @@
+# 개발 기록과 이 컴퓨터 · 학교 전용 메모는 올리지 않는다
+CLAUDE.md
+LOCAL.md
+node_modules/
+.claude/
+*.log
+_old/

@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html><head><title>견본 교사</title><meta name="viewport" content="width=device-width, initial-scale=1"></head>
+<body><p id="x"></p>
+<script>
+google.script.run.withSuccessHandler(function (r) { document.getElementById('x').textContent = '교사 ' + r; }).apiAdd(10, 1);
+</script>
+</body></html>
