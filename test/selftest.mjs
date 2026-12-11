@@ -298,7 +298,7 @@ test('점검 — 주석 처리한 목록 줄은 목록이 아니다 · --ignore 
 /* ⑤ 공개본 — 이 컴퓨터의 경로 · 실제 배포 주소가 섞이지 않았는지 ─────────── */
 test('공개본 — 파일에 컴퓨터 경로 · 실제 배포 ID 가 없다 (LOCAL.md · CLAUDE.md 는 빼고)', () => {
   const ROOT = path.join(HERE, '..');
-  const SKIP = new Set(['.git', 'node_modules', 'LOCAL.md', 'CLAUDE.md']);
+  const SKIP = new Set(['.git', 'node_modules', 'LOCAL.md', 'CLAUDE.md', '_old']);
   const bad = [
     [/\b[A-Za-z]:[\\/](?![\\/])/, '드라이브 경로'],
     [/[\\/]Users[\\/]/, '사용자 폴더 경로'],

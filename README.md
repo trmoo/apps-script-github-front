@@ -1,5 +1,7 @@
 # apps-script-github-front
 
+**한국어** · [English](README.en.md)
+
 **구글 계정이 여러 개 로그인된 폰에서 앱스 스크립트 웹 앱이 안 열리는 문제를 푸는 클로드 코드 스킬**
 
 > © 2026 티쳐무 · 모든 권리 보유 · 학교 수업·업무에는 자유롭게 쓰셔도 됩니다 ([LICENSE](LICENSE))

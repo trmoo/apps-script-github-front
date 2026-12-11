@@ -6,7 +6,7 @@
  *   node tools/install.mjs            → ~/.claude/skills/apps-script-github-front
  *   node tools/install.mjs --to <폴더>  → 다른 곳(예: 프로젝트의 .claude/skills/apps-script-github-front)
  *
- * - SKILL.md · README.md · LICENSE · files/ · tools/ · test/ 를 옮긴다(옛 files·tools·test 는 지우고 새로).
+ * - SKILL.md · README.md · README.en.md · LICENSE · files/ · tools/ · test/ 를 옮긴다(옛 files·tools·test 는 지우고 새로).
  * - LOCAL.md(내 학교 · 내 앱 메모)는 이 폴더에 있으면 함께 옮기고, 없으면 설치된 쪽 것을 그대로 둔다.
  * - 이미 스킬 폴더 안에서 돌렸으면(git clone 으로 바로 받은 경우) 아무것도 하지 않는다.
  */
@@ -30,7 +30,7 @@ if (!fs.existsSync(path.join(ROOT, 'SKILL.md'))) {
 }
 
 fs.mkdirSync(TO, { recursive: true });
-const FILES = ['SKILL.md', 'README.md', 'LICENSE'];
+const FILES = ['SKILL.md', 'README.md', 'README.en.md', 'LICENSE'];
 const DIRS = ['files', 'tools', 'test'];
 for (const f of FILES) {
   if (fs.existsSync(path.join(ROOT, f))) fs.copyFileSync(path.join(ROOT, f), path.join(TO, f));
